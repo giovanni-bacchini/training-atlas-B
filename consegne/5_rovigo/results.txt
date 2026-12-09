@@ -1,0 +1,57 @@
+- Number of simulations: 200
+- Output directory: 5_rovigo
+- Launch site: rovigo
+- Geometry v1.8, aerodynamics v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv, motor SRAD/v1.1, recovery v1.1, airbrakes None
+
+Out of Rail Time
+	Mean Value: 0.472 s
+	Standard Deviation: 0.001 s
+
+Out of Rail Velocity
+	Mean Value: 40.511 m/s
+	Standard Deviation: 0.089 m/s
+
+Apogee Time
+	Mean Value: 26.748 s
+	Standard Deviation: 0.058 s
+
+Apogee Altitude
+	Mean Value: 3519.699 m
+	Standard Deviation: 18.58 m
+
+Impact Velocity
+	Mean Value: -6.305 m/s
+	Standard Deviation: 0.061 m/s
+
+Initial Static Margin
+	Mean Value: 2.008 c
+	Standard Deviation: 0.041 c
+
+Out of Rail Static Margin
+	Mean Value: 2.142 c
+	Standard Deviation: 0.041 c
+
+Final Static Margin
+	Mean Value: 3.163 c
+	Standard Deviation: 0.045 c
+
+Maximum Velocity
+	Mean Value: 301.158 m/s
+	Standard Deviation: 1.288 m/s
+
+Maximum Acceleration
+	Mean Value: 110.178 m/s^2
+	Standard Deviation: 0.46 m/s^2
+
+Drogue Parachute Trigger Time
+	Mean Value: 26.858 s
+	Standard Deviation: 0.058 s
+
+Drogue Parachute Fully Inflated Time
+	Mean Value: 28.641 s
+	Standard Deviation: 0.119 s
+
+Drogue Parachute Fully Inflated Velocity
+	Mean Value: 29.957 m/s
+	Standard Deviation: 1.703 m/s
+
